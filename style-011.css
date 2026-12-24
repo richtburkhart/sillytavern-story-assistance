@@ -1,0 +1,54 @@
+/* No external resources. The existing four-button storytelling toolbar is unchanged. */
+#send_form [data-action-id="zer0-story-assist:suggestions"] {
+    box-sizing:border-box; flex:0 0 auto; display:inline-flex;align-items:center;
+    justify-content:center; min-width:44px; min-height:44px; cursor:pointer;
+}
+[data-action-id^="zer0-story-assist:"][hidden]{display:none!important}
+[data-action-id^="zer0-story-assist:"][aria-disabled="true"]{opacity:.45;cursor:default}
+.zsa-dialog{
+    box-sizing:border-box; color:var(--SmartThemeBodyColor,#f4f3f8);
+    background:var(--SmartThemeBlurTintColor,#242631);border:1px solid currentColor;
+    border-radius:14px;box-shadow:0 8px 42px #0008;
+    width:min(640px,calc(100vw - 24px));max-width:calc(100vw - 24px);
+    max-height:calc(var(--zsa-vh,100vh) - 32px);
+    margin:auto;padding:16px;overflow:auto;overscroll-behavior:contain;
+}
+.zsa-dialog[open]{display:flex;flex-direction:column;gap:12px}
+.zsa-dialog::backdrop{background:#05060cb0}
+.zsa-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex:0 0 auto}
+.zsa-head h2{font-size:1.25rem;margin:0;color:inherit}
+.zsa-help,.zsa-status,.zsa-draft p{font-size:.92rem;line-height:1.4;margin:0;color:inherit;overflow-wrap:anywhere}
+.zsa-status{min-height:1.4em;flex-shrink:0; opacity:.9}
+.zsa-scroll{overflow:auto;overscroll-behavior:contain;min-height:80px;flex:1 1 auto;max-height:54vh;display:flex;flex-direction:column;gap:12px;padding:2px}
+.zsa-controls{flex:0 0 auto;display:flex;flex-direction:column;gap:8px;min-width:0}
+.zsa-controls label{font-size:.92rem;font-weight:600}
+.zsa-question{box-sizing:border-box;resize:vertical;min-height:56px;max-height:140px;width:100%;font:inherit;font-size:16px;
+  border:1px solid currentColor;border-radius:6px;padding:10px;background:#0002;color:inherit}
+.zsa-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.zsa-btn,.zsa-choice{box-sizing:border-box;border:1px solid currentColor;border-radius:8px;color:inherit;background:#ffffff0d;
+  min-height:44px;padding:9px 12px;font:inherit;cursor:pointer;touch-action:manipulation}
+.zsa-btn:focus-visible,.zsa-choice:focus-visible,.zsa-question:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.zsa-btn:disabled,.zsa-choice:disabled{opacity:.5;cursor:default}
+.zsa-btn[hidden],.zsa-draft[hidden],.zsa-question[hidden],.zsa-controls label[hidden],.zsa-actions[hidden]{display:none!important}
+.zsa-choice{display:flex;flex:0 0 auto;width:100%;text-align:left;gap:10px;align-items:flex-start;line-height:1.5}
+.zsa-choice-text,.zsa-text{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}
+.zsa-number{border:1px solid currentColor;border-radius:6px;line-height:1.25em;padding:2px 6px;flex-shrink:0}
+.zsa-turn{padding:10px 12px;border:1px solid #8887;border-radius:8px}
+.zsa-turn h3{font-size:.95rem;margin:0 0 6px}
+.zsa-evidence{font-size:.85rem;margin-top:8px}
+.zsa-evidence summary{cursor:pointer;min-height:28px}
+.zsa-evidence ul{margin:6px 0 0;padding-left:24px;overflow-wrap:anywhere}
+.zsa-empty{line-height:1.5;margin:8px}
+.zsa-draft{border:1px solid currentColor;border-radius:8px;padding:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.zsa-draft p{width:100%}
+@media(max-width:600px){
+  .zsa-dialog{width:calc(100vw - 16px);max-width:calc(100vw - 16px);padding:12px;
+    max-height:calc(var(--zsa-vh,100vh) - max(16px,env(safe-area-inset-top,0px)) - max(16px,env(safe-area-inset-bottom,0px)));gap:8px}
+  .zsa-scroll{max-height:none;min-height:40px}
+  .zsa-head h2{font-size:1.1rem}
+  .zsa-question{max-height:100px}
+  .zsa-actions .zsa-btn{flex:1 1 auto}
+}
+
+.zsa-citation-warning{border-left:3px solid currentColor;padding-left:8px;font-size:.9rem;line-height:1.4}
+.zsa-evidence li{margin-bottom:8px}
