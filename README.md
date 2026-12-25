@@ -6,3 +6,7 @@ Read-only, on-demand Story Assistant and Suggested Responses, using the dedicate
 - Story Assistant appears in the native wand menu; Suggested Responses is adjacent to the composer. Optional unified toolbar v0.1.7 routes both under Tools.
 - Native 1.20.1 actions and connection profile service; no external dependencies or uploaded user story data.
 - v0.1.2 was hosted QA-only. v0.1.3 enables exact configured playthrough scopes after disposable testing.
+
+## 0.1.4 disposable QA candidate
+
+Full accepted-transcript lexical search with rare-term ranking, direct message references, complete relevant messages and adjacent exchanges, and carry-forward citation anchors for a side conversation. Full enabled bound canon entries are preferred. The assistant uses a normal selective budget, expanding only for high-priority indivisible sources (hard bounded context); exceptionally large individual sources that cannot fit are explicitly labelled partial. Search further is a user-initiated question using the previous conversation and additional targeted evidence. No automatic model requests. The Suggestions path remains restricted to the immediate playable scene and persona; it selects complete recent rows where possible and labels an exceptional oversized latest passage. No transcript, lore, memory, state, settings or account writes.
