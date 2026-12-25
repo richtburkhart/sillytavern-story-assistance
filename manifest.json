@@ -1,10 +1,10 @@
 {
   "display_name": "Story Assistant & Suggested Responses",
   "loading_order": 145,
-  "js": "index-019.js",
-  "css": "style-018.css",
+  "js": "index-0110.js",
+  "css": "style-0110.css",
   "author": "Zer0",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "minimum_client_version": "1.20.1",
   "auto_update": false
 }
