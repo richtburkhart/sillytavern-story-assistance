@@ -20,3 +20,5 @@ Preserves the 0.1.5 complete-message, multi-exchange retrieval path. For history
 ## 0.1.8 disposable QA candidate
 
 Adds read-only academic timetable references from the existing server-backed stage v0.4.0 modules, only when the exact active playthrough opted in and its shared template and revision-anchored enrollment ledger validate. Current classes, timetable, and academic schedule queries select complete relevant individual/template references by A-* IDs; direct ID and contextual follow-up citations are supported. Historical course-selection questions remain grounded in complete accepted messages, not current enrollment as retroactive evidence. Existing calendar and thread retrieval continues if academic data is unavailable or invalid. Legacy timetable example clauses are adjusted in a cloned prompt reference only, never in the underlying shared canon. No timetable state is included in Suggested Responses. No new model requests, data writes, or raw error diagnostics.
+
+0.1.9 enables the 0.1.8 read-only retrieval and scoped academic access after disposable hosted QA. No retrieval behavior changed.
