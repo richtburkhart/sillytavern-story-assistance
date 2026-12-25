@@ -10,3 +10,5 @@ Read-only, on-demand Story Assistant and Suggested Responses, using the dedicate
 ## 0.1.5 disposable QA candidate
 
 Full accepted-transcript lexical search with rare-term ranking and exact recurring named-phrase links across distinct conversation clusters, direct message references, complete relevant messages and adjacent exchanges, and carry-forward citation anchors for a side conversation. Full enabled bound canon entries are preferred. The assistant uses a normal selective budget, expanding only for high-priority indivisible sources (hard bounded context); exceptionally large individual sources that cannot fit are explicitly labelled partial. Search further is a user-initiated question using the previous conversation and additional targeted evidence. No automatic model requests. The Suggestions path remains restricted to the immediate playable scene and persona; it selects complete recent rows where possible and labels an exceptional oversized latest passage. No transcript, lore, memory, state, settings or account writes.
+
+0.1.6 enables the 0.1.5 retrieval logic after hosted disposable QA. Only the UI QA gate changed.
